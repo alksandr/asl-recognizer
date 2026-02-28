@@ -1,5 +1,7 @@
 # ASL Gesture Recognizer 🤟
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-%E2%98%95-yellow?style=flat-square&logo=buy-me-a-coffee)](https://buymeacoffee.com/lesik7)
+
 Real-time American Sign Language fingerspelling recognition on Raspberry Pi 4.
 
 ## Stack
